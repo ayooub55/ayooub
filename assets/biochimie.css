@@ -304,3 +304,11 @@ nav .brand::before{background:linear-gradient(135deg,#22d3ee,#f59e0b)}
 figure.pep{margin:16px 0;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--soft);color:var(--ink)}
 figure.pep svg{width:100%;height:auto;display:block}
 figure.pep figcaption{font-size:13px;color:var(--mut);margin-top:8px;line-height:1.6}
+
+/* ---------- boutons de téléchargement dans le hero ---------- */
+.hero .chip.dl{display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;
+  background:#fcd34d;color:#1b2a3f;border:1px solid #ffe08a;font-weight:700;
+  box-shadow:0 6px 16px -8px rgba(0,0,0,.55);transition:transform .15s,filter .15s}
+.hero .chip.dl:hover{transform:translateY(-1px);filter:brightness(1.04);color:#1b2a3f}
+.hero .chip.dl:active{transform:translateY(0)}
+.hero .row-dl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}

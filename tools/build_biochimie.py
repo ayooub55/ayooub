@@ -1623,6 +1623,29 @@ RES = """
 <a href="https://drive.google.com/file/d/1BiccimeNgxSkb3GxU9rsFyD6uuC07KZj/view" target="_blank" rel="noopener">QCM Chimie-Biochimie</a>
 </div>
 
+<h3>Partager avec un ami</h3>
+<div class="box tip"><b class="t">Le fichier à envoyer</b>
+<b>⬇ Page HTML hors ligne</b> : un seul fichier de 1,7 Mo qui contient <b>tout</b> — les 13 chapitres,
+les schémas, les 108 QCM interactifs et les flashcards, images incluses. Il s'ouvre par un simple
+<b>double-clic</b>, sans internet, sur téléphone comme sur ordinateur.
+<div style="margin-top:8px"><a href="cours/biochimie-structurale-cours-hors-ligne.html" download
+  style="display:inline-block;background:#0f766e;color:#fff;text-decoration:none;font-weight:700;
+  padding:9px 16px;border-radius:10px">⬇ Télécharger le fichier à envoyer (1,7 Mo)</a></div>
+<div style="margin-top:8px;font-size:14px">Sur téléphone, le plus simple : ouvrir le site, toucher
+<b>« ⬇ Page HTML hors ligne »</b>, puis <b>Partager → WhatsApp</b> le fichier téléchargé.
+WhatsApp accepte les fichiers jusqu'à 2 Go : celui-ci passe sans problème.</div>
+</div>
+
+<div class="box ex"><b class="t">Et si on veut juste un lien ?</b>
+Envoyer l'adresse de cette page ne suffit pas si l'ami n'est pas sur le même réseau : le site tourne
+sur un serveur local. Les trois solutions, de la plus simple à la plus complète :
+<ul>
+<li><b>le fichier HTML autonome</b> (recommandé) : il marche partout, tout de suite ;</li>
+<li><b>le PDF</b> (69 pages) : pour lire ou imprimer, mais les QCM ne sont pas interactifs ;</li>
+<li><b>mettre le dossier en ligne</b> (GitHub Pages, Netlify…) : là, un simple lien suffit.</li>
+</ul>
+</div>
+
 <h3>Sur ce site</h3>
 <div class="vids real">
 <a href="cours/biochimie-structurale-plan.html">Plan du module (12 séances)</a>
@@ -2237,7 +2260,7 @@ HERO = """
     <span class="chip">12 parties annoncées</span><span class="chip">Bilan lipidique</span><span class="chip">Sphingolipides (annoncé)</span><span class="chip">Acides aminés</span><span class="chip">Hémoglobine</span><span class="chip">Enzymes &amp; coenzymes</span><span class="chip">Schémas du diaporama</span>
     <span class="chip">Pièges d'examen</span><span class="chip">QCM corrigés</span>
     <span class="chip">Flashcards</span><span class="chip">Examen chronométré</span>
-    <a class="chip" href="cours/biochimie-structurale-cours-hors-ligne.html" download style="text-decoration:none">⬇ Page HTML hors ligne</a> <a class="chip" href="cours/biochimie-structurale-cours.pdf" download style="text-decoration:none">⬇ PDF du cours</a>
+    <a class="chip dl" href="cours/biochimie-structurale-cours-hors-ligne.html" download>⬇ Page HTML hors ligne</a> <a class="chip dl" href="cours/biochimie-structurale-cours.pdf" download>⬇ PDF du cours</a>
   </div>
 </div>
 <div id="toc"></div>
