@@ -57,6 +57,21 @@ padding:2px 8px;border-radius:99px;background:var(--accbg);color:var(--acc2);mar
 
 <main class="wrap">
 
+<div class="card" style="border-left:4px solid #fcd34d;background:#fffbeb">
+  <h2 style="margin-top:0">Les boutons ne téléchargent rien ?</h2>
+  <p class="note" style="font-size:14px">Si cette page est affichée <b>dans un cadre</b> (Arena, Drive, Notion,
+  WhatsApp…), le navigateur <b>bloque les téléchargements</b>. Trois solutions, dans l'ordre :</p>
+  <ol style="font-size:14px;color:var(--ink)">
+    <li><b>Ouvrir la page dans un vrai onglet</b> : les boutons ouvrent maintenant le fichier dans un
+    <b>nouvel onglet</b> — là, <b>Ctrl+S</b> (ou l'icône ⬇ du lecteur PDF) l'enregistre.</li>
+    <li><b>Clic droit → « Enregistrer la cible du lien sous… »</b> sur le bouton : ça marche même en cadre.</li>
+    <li><b>Passer par le dossier Drive</b> : <a href="https://drive.google.com/drive/folders/1lSD3Jn6nN3pMgqYK5POfiY0XiL9kOWCd" target="_blank" rel="noopener">les 6 fichiers y sont</a>,
+    et Drive télécharge sans blocage.</li>
+  </ol>
+  <p class="note" style="font-size:13px">En local (fichier ouvert par double-clic), les boutons téléchargent
+  normalement. Un PDF, lui, s'ouvre toujours dans le lecteur : c'est le comportement normal de Chrome.</p>
+</div>
+
 <div class="card">
   <h2>Les incontournables <span class="pill">à garder</span></h2>
 
@@ -214,6 +229,7 @@ padding:2px 8px;border-radius:99px;background:var(--accbg);color:var(--acc2);mar
     <button type="button" id="dark">🌙 Sombre</button>
   </div>
   <div class="note" id="msg" style="margin-top:8px"></div>
+  <div class="note" id="tip" style="display:none;margin-top:8px;color:#b45309;font-weight:600"></div>
 </div>
 
 <div class="card">
@@ -242,6 +258,26 @@ padding:2px 8px;border-radius:99px;background:var(--accbg);color:var(--acc2);mar
 </main>
 
 <script>
+(function(){
+  /* 1) ouvre les liens dans un nouvel onglet : dans un aperçu en iframe (Arena, Drive, Notion…),
+        un telechargement direct est bloque par le navigateur. */
+  document.querySelectorAll('a[download]').forEach(function(a){
+    a.setAttribute('target','_blank');
+    a.setAttribute('rel','noopener');
+  });
+
+  /* 2) message d'aide si le fichier s'ouvre au lieu de se telecharger */
+  document.querySelectorAll('a[download]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var n=document.getElementById('tip');
+      if(!n) return;
+      n.style.display='block';
+      n.textContent = "Le fichier s'ouvre dans un nouvel onglet ? Utilise Ctrl+S (ou l'icone de telechargement du lecteur PDF) : c'est la seule solution dans certains apercus integres.";
+      setTimeout(function(){ n.style.display='none'; }, 9000);
+    });
+  });
+})();
+
 (function(){
   var files=[
     ["cours/biochimie-structurale-cours-hors-ligne.html","biochimie-structurale-cours-hors-ligne.html"],

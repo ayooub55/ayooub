@@ -519,6 +519,9 @@ ul,ol{margin:8px 0 8px 20px;padding:0}li{margin:4px 0}
   });
   lb.addEventListener('click',function(){ lb.classList.remove('on'); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') lb.classList.remove('on'); });
+  document.querySelectorAll('a[download]').forEach(function(a){
+    a.setAttribute('target','_blank'); a.setAttribute('rel','noopener');
+  });
   var d=document.getElementById('dark');
   var saved=localStorage.getItem('bio-fiche-dark');
   if(saved==='1'){ document.body.classList.add('dark'); d.textContent='☀️ Clair'; }
