@@ -1626,8 +1626,7 @@ RES = """
 <h3>Le dossier Drive (lien public)</h3>
 <p>Les mêmes fichiers, rangés dans un dossier Google Drive partageable :</p>
 <div class="vids real">
-<a href="https://drive.google.com/drive/folders/1lSD3Jn6nN3pMgqYK5POfiY0XiL9kOWCd" target="_blank" rel="noopener"><b>📁 Biochimie structurale — révision FMDC</b> (dossier, 6 fichiers)</a>
-<a href="https://drive.google.com/file/d/1ttoOiz2wXs2zf9BjpoZAD2ZDlPQUoe2C/view" target="_blank" rel="noopener">0 - index.html (la page du site, telle quelle)</a>
+<a href="https://drive.google.com/drive/folders/1lSD3Jn6nN3pMgqYK5POfiY0XiL9kOWCd" target="_blank" rel="noopener"><b>📁 Biochimie structurale — révision FMDC</b> (dossier, 5 fichiers)</a>
 <a href="https://drive.google.com/file/d/1Ffo--ioYEzeXSnI6FXAexKxTgDqENuef/view" target="_blank" rel="noopener">1 - Cours complet (HTML hors ligne)</a>
 <a href="https://drive.google.com/file/d/17HLQyk4cpYAN_jCg-rTBzrds4QUOZm4y/view" target="_blank" rel="noopener">2 - Cours complet (PDF 69 pages)</a>
 <a href="https://drive.google.com/file/d/1s8arT0ct6CfQlnPn3mtXxRbYPQgrtv_v/view" target="_blank" rel="noopener">3 - La fiche manuscrite expliquée (HTML)</a>
