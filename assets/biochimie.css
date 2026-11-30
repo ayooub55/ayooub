@@ -299,6 +299,18 @@ figure.pep{margin:16px 0;padding:12px;border:1px solid var(--line);border-radius
 figure.pep svg{width:100%;height:auto;display:block}
 figure.pep figcaption{font-size:13px;color:var(--mut);margin-top:8px;line-height:1.6}
 
+/* ---------- effet fluide au curseur dans le hero ---------- */
+.hero>.fx{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;
+  pointer-events:none;opacity:.9;mix-blend-mode:screen;border-radius:inherit}
+.hero>.kick,.hero>h1,.hero>p,.hero>.dash,.hero>.chips,.hero>.tooth{position:relative;z-index:1}
+.hero .tooth{z-index:1}
+
+/* curseur : le hero devient la zone d'interaction */
+.hero.has-fx{cursor:crosshair}
+.hero.has-fx a,.hero.has-fx button{cursor:pointer}
+@media (prefers-reduced-motion:reduce){.hero>.fx{display:none}}
+@media print{.hero>.fx{display:none}}
+
 /* ---------- boutons de téléchargement dans le hero ---------- */
 .hero .chip.dl{display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;
   background:#fcd34d;color:#1b2a3f;border:1px solid #ffe08a;font-weight:700;

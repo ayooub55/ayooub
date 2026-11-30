@@ -17,6 +17,7 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CSS = (ROOT / "assets" / "biochimie.css").read_text(encoding="utf-8")
+FLUID = (ROOT / "assets" / "fluid.js").read_text(encoding="utf-8")
 
 # --------------------------------------------------------------------------
 # Contenu
@@ -2583,6 +2584,9 @@ document.getElementById('search').addEventListener('input', function(){{
   }});
   document.addEventListener('keydown', function(e){{ if (e.key === 'Escape') lb.classList.remove('on'); }});
 }})();
+</script>
+<script>
+{FLUID}
 </script>
 </body>
 </html>
