@@ -1623,6 +1623,24 @@ RES = """
 <a href="https://drive.google.com/file/d/1BiccimeNgxSkb3GxU9rsFyD6uuC07KZj/view" target="_blank" rel="noopener">QCM Chimie-Biochimie</a>
 </div>
 
+<h3>Le dossier Drive (lien public)</h3>
+<p>Les mêmes fichiers, rangés dans un dossier Google Drive partageable :</p>
+<div class="vids real">
+<a href="https://drive.google.com/drive/folders/1lSD3Jn6nN3pMgqYK5POfiY0XiL9kOWCd" target="_blank" rel="noopener"><b>📁 Biochimie structurale — révision FMDC</b> (dossier, 5 fichiers)</a>
+<a href="https://drive.google.com/file/d/1Ffo--ioYEzeXSnI6FXAexKxTgDqENuef/view" target="_blank" rel="noopener">1 - Cours complet (HTML hors ligne)</a>
+<a href="https://drive.google.com/file/d/17HLQyk4cpYAN_jCg-rTBzrds4QUOZm4y/view" target="_blank" rel="noopener">2 - Cours complet (PDF 69 pages)</a>
+<a href="https://drive.google.com/file/d/1s8arT0ct6CfQlnPn3mtXxRbYPQgrtv_v/view" target="_blank" rel="noopener">3 - La fiche manuscrite expliquée (HTML)</a>
+<a href="https://drive.google.com/file/d/14SHp7nwEMr7aDwqUROaIHPypo7SjYQYA/view" target="_blank" rel="noopener">4 - La fiche manuscrite expliquée (PDF 15 pages)</a>
+<a href="https://drive.google.com/file/d/13SdxeMcayL3izZNZb3h79XicwGWra9QP/view" target="_blank" rel="noopener">5 - Plan du module (PDF 2 pages)</a>
+</div>
+<div class="box ex" style="margin-top:10px"><b class="t">À savoir sur le fichier HTML dans Drive</b>
+Drive <b>ne transforme pas</b> un fichier <code>.html</code> en page web : il l'affiche comme du
+<b>texte</b> (code) et le télécharge tel quel. C'est normal. Ton ami doit donc : ouvrir le dossier
+→ clic droit sur le fichier → <b>Télécharger</b> → puis <b>double-clic</b> sur le fichier téléchargé :
+la page s'ouvre dans le navigateur et fonctionne <b>hors ligne</b>. Si Drive propose « Ouvrir avec Google Docs »,
+refuse : ça casse la mise en page.
+</div>
+
 <h3>Partager avec un ami</h3>
 <div class="box tip"><b class="t">Le fichier à envoyer</b>
 <b>⬇ Page HTML hors ligne</b> : un seul fichier de 1,7 Mo qui contient <b>tout</b> — les 13 chapitres,
