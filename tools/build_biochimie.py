@@ -1647,12 +1647,21 @@ refuse : ça casse la mise en page.
 <b>⬇ Page HTML hors ligne</b> : un seul fichier de 1,7 Mo qui contient <b>tout</b> — les 13 chapitres,
 les schémas, les 108 QCM interactifs et les flashcards, images incluses. Il s'ouvre par un simple
 <b>double-clic</b>, sans internet, sur téléphone comme sur ordinateur.
-<div style="margin-top:8px"><a href="cours/biochimie-structurale-cours-hors-ligne.html" download
-  style="display:inline-block;background:#0f766e;color:#fff;text-decoration:none;font-weight:700;
-  padding:9px 16px;border-radius:10px">⬇ Télécharger le fichier à envoyer (1,7 Mo)</a></div>
-<div style="margin-top:8px;font-size:14px">Sur téléphone, le plus simple : ouvrir le site, toucher
-<b>« ⬇ Page HTML hors ligne »</b>, puis <b>Partager → WhatsApp</b> le fichier téléchargé.
-WhatsApp accepte les fichiers jusqu'à 2 Go : celui-ci passe sans problème.</div>
+<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+  <a href="cours/biochimie-structurale-cours-hors-ligne.html" download
+     style="display:inline-block;background:#0f766e;color:#fff;text-decoration:none;font-weight:700;
+     padding:9px 16px;border-radius:10px">⬇ Télécharger le fichier (1,7 Mo)</a>
+  <a href="cours/biochimie-structurale-cours-hors-ligne.html" target="_blank" rel="noopener"
+     style="display:inline-block;background:#fff;color:#0f766e;border:2px solid #0f766e;text-decoration:none;
+     font-weight:700;padding:9px 16px;border-radius:10px">Ouvrir dans un onglet</a>
+  <a href="https://drive.google.com/file/d/1Ffo--ioYEzeXSnI6FXAexKxTgDqENuef/view" target="_blank" rel="noopener"
+     style="display:inline-block;background:#1a73e8;color:#fff;text-decoration:none;font-weight:700;
+     padding:9px 16px;border-radius:10px">Ouvrir sur Drive ⬈</a>
+</div>
+<div style="margin-top:8px;font-size:14px">Si le bouton vert ne fait rien, c'est que la page est affichée
+dans un cadre (aperçu Arena / WhatsApp / Notion) : le navigateur bloque alors les téléchargements.
+<b>Utilise « Ouvrir sur Drive »</b> (bouton bleu) : Drive télécharge sans blocage, ou clic droit sur le
+bouton vert → <b>« Enregistrer la cible du lien sous… »</b>.</div>
 </div>
 
 <div class="box ex"><b class="t">Et si on veut juste un lien ?</b>
@@ -1671,7 +1680,7 @@ sur un serveur local. Les trois solutions, de la plus simple à la plus complèt
 <a href="cours/biochimie-structurale-plan.html">Plan du module (12 séances)</a>
 <a href="cours/biochimie-structurale.html">Cours expliqué — Pr. Khlil</a>
 <a href="cours/plan-biochimie-structurale.pdf" target="_blank" rel="noopener">Plan en PDF — 2 pages</a>
-<a href="cours/biochimie-structurale-cours-hors-ligne.html" download>⬇ Tout le cours en HTML hors ligne — un seul fichier (1,7 Mo)</a>
+<a href="cours/biochimie-structurale-cours-hors-ligne.html" download target="_blank" rel="noopener">⬇ Tout le cours en HTML hors ligne — un seul fichier (1,7 Mo)</a> <a href="https://drive.google.com/file/d/1Ffo--ioYEzeXSnI6FXAexKxTgDqENuef/view" target="_blank" rel="noopener">(sur Drive, si le téléchargement est bloqué)</a>
 <a href="cours/biochimie-structurale-cours.pdf" target="_blank" rel="noopener">⬇ Tout le cours en PDF — 69 pages</a>
 <a href="cours/biochimie-fiche-expliquee.pdf" target="_blank" rel="noopener">⬇ La fiche manuscrite expliquée en PDF — 15 pages</a>
 <a href="cours/biochimie-fiche-expliquee.html">La fiche manuscrite expliquée — page par page</a>
