@@ -1,0 +1,21 @@
+BIOCHIMIE STRUCTURALE — FMDC CASABLANCA — 1re ANNEE / SEMESTRE 1
+=================================================================
+
+Deux fichiers, rien d'autre a installer :
+
+  index.html            Le projet complet, en UN SEUL fichier (1,7 Mo).
+                        Tout est dedans : 13 chapitres, les 8 schemas, les
+                        108 QCM interactifs, les 108 flashcards, l'examen blanc.
+                        Aucune connexion internet n'est necessaire.
+
+  telechargements.html  La page des telechargements (facultative) : elle donne
+                        acces aux PDF (cours 69 pages, fiche expliquee 15 pages,
+                        plan du module) sur Google Drive.
+
+COMMENT OUVRIR
+  1. Telecharger les deux fichiers dans le MEME dossier (par exemple le Bureau).
+  2. Double-cliquer sur index.html : il s'ouvre dans le navigateur.
+  3. Sur telephone : ouvrir le fichier depuis "Fichiers" -> Chrome / Safari.
+
+DOSSIER DRIVE (meme contenu, version PDF comprise)
+  https://drive.google.com/drive/folders/1lSD3Jn6nN3pMgqYK5POfiY0XiL9kOWCd
